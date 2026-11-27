@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подбор кладовой по вещам — ПЛЮСМЕСТО</title>
+<meta name="description" content="Отметьте вещи, которые нужно хранить, и получите рекомендуемый формат кладовой: S, M, L или XL.">
+<link rel="canonical" href="https://plusmesto.example/selection.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ПЛЮСМЕСТО">
+<meta property="og:title" content="Подбор кладовой по вещам — ПЛЮСМЕСТО">
+<meta property="og:description" content="Отметьте вещи, которые нужно хранить, и получите рекомендуемый формат кладовой: S, M, L или XL.">
+<meta property="og:url" content="https://plusmesto.example/selection.html">
+<meta name="theme-color" content="#16334F">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='-2 -2 104 104' width='64' height='64' aria-hidden='true'><path d='M0,0 h84.0 v11.5 h-84.0 Z M0,72.5 h84.0 v11.5 h-84.0 Z M0,0 h11.5 v84.0 h-11.5 Z M72.5,0 h11.5 v84.0 h-11.5 Z M0,36.25 h84.0 v7.13 h-84.0 Z M38.435,0 h7.13 v84.0 h-7.13 Z M52.0,52.0 h30.5 v30.5 h-30.5 Z' fill='%2316334F'/></svg>">
+<link rel="preload" href="assets/fonts/Unbounded-600.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/GolosText-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="ПЛЮСМЕСТО — на главную"><svg viewBox="-2 -2 104 104" width="26" height="26" aria-hidden="true"><path d="M0,0 h84.0 v11.5 h-84.0 Z M0,72.5 h84.0 v11.5 h-84.0 Z M0,0 h11.5 v84.0 h-11.5 Z M72.5,0 h11.5 v84.0 h-11.5 Z M0,36.25 h84.0 v7.13 h-84.0 Z M38.435,0 h7.13 v84.0 h-7.13 Z M52.0,52.0 h30.5 v30.5 h-30.5 Z" fill="#16334F"/></svg><span>ПЛЮСМЕСТО</span></a>
+    <nav class="nav" aria-label="Основная навигация"><a href="catalog.html">Кладовые</a><a href="how.html">Как это работает</a><a href="locations.html">Объекты</a><a href="pricing.html">Тарифы</a><a href="contacts.html">Контакты</a></nav>
+    <div class="head-cta"><a class="btn btn--sm" href="booking.html" data-cta="head"><span>Забронировать<span class="arr"></span></span></a></div>
+    <button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="drawer"><i></i></button>
+  </div>
+</header>
+<div class="drawer" id="drawer"><a href="catalog.html">Кладовые</a><a href="how.html">Как это работает</a><a href="locations.html">Объекты</a><a href="pricing.html">Тарифы</a><a href="contacts.html">Контакты</a><a href="benefits.html">Преимущества</a><a href="security.html">Безопасность</a><a href="faq.html">Вопросы</a><a href="account.html">Личный кабинет</a><a class="btn" href="booking.html"><span>Забронировать<span class="arr"></span></span></a></div>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Главная</a><span>/</span><span>Подбор</span></div>
+  <h1>Подберите формат<br>за минуту</h1>
+  <p class="lead">Отметьте, что хотите хранить. Мы посчитаем объём и покажем подходящую кладовую — без звонка и замера.</p>
+</div></section>
+<section class="wrap">
+  <div class="selector" id="selector">
+    <div>
+      <div class="kicker" style="margin-bottom:8px">Что храните</div>
+      
+      <label class="thing"><input type="checkbox" id="bike" data-m3="0.9"><span class="box"></span>
+        <span class="t">Велосипед</span><span class="m">≈ 0,9 м³</span></label>
+      <label class="thing"><input type="checkbox" id="ski" data-m3="0.5"><span class="box"></span>
+        <span class="t">Лыжи и сноуборд</span><span class="m">≈ 0,5 м³</span></label>
+      <label class="thing"><input type="checkbox" id="suit" data-m3="0.5"><span class="box"></span>
+        <span class="t">Чемоданы</span><span class="m">≈ 0,5 м³</span></label>
+      <label class="thing"><input type="checkbox" id="box" data-m3="0.8"><span class="box"></span>
+        <span class="t">Коробки (5–10 шт.)</span><span class="m">≈ 0,8 м³</span></label>
+      <label class="thing"><input type="checkbox" id="kids" data-m3="1.2"><span class="box"></span>
+        <span class="t">Коляска, детские вещи</span><span class="m">≈ 1,2 м³</span></label>
+      <label class="thing"><input type="checkbox" id="tools" data-m3="1.4"><span class="box"></span>
+        <span class="t">Инструмент и мастерская</span><span class="m">≈ 1,4 м³</span></label>
+      <label class="thing"><input type="checkbox" id="furn" data-m3="2.6"><span class="box"></span>
+        <span class="t">Мебель на время ремонта</span><span class="m">≈ 2,6 м³</span></label>
+      <label class="thing"><input type="checkbox" id="season" data-m3="0.4"><span class="box"></span>
+        <span class="t">Сезонная одежда</span><span class="m">≈ 0,4 м³</span></label>
+      <p class="mono" style="margin-top:18px;color:var(--muted)">Расчёт по средним объёмам. Точный размер лучше проверить на месте.</p>
+    </div>
+    <aside class="result">
+      <div class="mono" style="color:var(--navy);opacity:.6">Рекомендация</div>
+      <div class="letter" id="rec-letter">—</div>
+      <h3 id="rec-title">Выберите вещи</h3>
+      <p id="rec-desc">Отметьте, что хотите хранить, — покажем подходящий формат.</p>
+      <div class="meter"><i></i></div>
+      <div class="mono" id="rec-area" style="color:var(--muted);margin-bottom:16px"></div>
+      <a class="btn" id="rec-link" href="catalog.html"><span>Открыть каталог<span class="arr"></span></span></a>
+    </aside>
+  </div>
+</section>
+</main>
+<div class="mobile-cta"><span>Кладовая от 2 900 ₽ / мес</span><a class="btn" href="catalog.html">Выбрать</a></div>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <svg viewBox="-2 -2 104 104" width="34" height="34" aria-hidden="true"><path d="M0,0 h84.0 v11.5 h-84.0 Z M0,72.5 h84.0 v11.5 h-84.0 Z M0,0 h11.5 v84.0 h-11.5 Z M72.5,0 h11.5 v84.0 h-11.5 Z M0,36.25 h84.0 v7.13 h-84.0 Z M38.435,0 h7.13 v84.0 h-7.13 Z M52.0,52.0 h30.5 v30.5 h-30.5 Z" fill="#D8C7A8"/></svg>
+        <p>Индивидуальные кладовые рядом с домом. Больше места — без переезда, ремонта и расставания с вещами.</p>
+      </div>
+      <div>
+        <h4>Кладовые</h4>
+        <a href="catalog.html">Каталог</a><a href="selection.html">Подбор формата</a><a href="locations.html">Объекты</a><a href="pricing.html">Тарифы</a>
+      </div>
+      <div>
+        <h4>Сервис</h4>
+        <a href="how.html">Как это работает</a><a href="security.html">Безопасность</a><a href="benefits.html">Преимущества</a><a href="faq.html">Вопросы и ответы</a>
+      </div>
+      <div>
+        <h4>Связь</h4>
+        <a href="contacts.html">Контакты</a><a href="booking.html">Бронирование</a><a href="account.html">Личный кабинет</a><a href="privacy.html">Политика данных</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ПЛЮСМЕСТО · демонстрационная версия сайта</span>
+      <span>Москва · телефон и адреса уточняются</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+</body></html>

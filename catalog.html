@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог кладовых — ПЛЮСМЕСТО</title>
+<meta name="description" content="Свободные кладовые 3–9 м²: фильтры по площади, цене и объекту, статус доступности и переход к бронированию.">
+<link rel="canonical" href="https://plusmesto.example/catalog.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ПЛЮСМЕСТО">
+<meta property="og:title" content="Каталог кладовых — ПЛЮСМЕСТО">
+<meta property="og:description" content="Свободные кладовые 3–9 м²: фильтры по площади, цене и объекту, статус доступности и переход к бронированию.">
+<meta property="og:url" content="https://plusmesto.example/catalog.html">
+<meta name="theme-color" content="#16334F">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='-2 -2 104 104' width='64' height='64' aria-hidden='true'><path d='M0,0 h84.0 v11.5 h-84.0 Z M0,72.5 h84.0 v11.5 h-84.0 Z M0,0 h11.5 v84.0 h-11.5 Z M72.5,0 h11.5 v84.0 h-11.5 Z M0,36.25 h84.0 v7.13 h-84.0 Z M38.435,0 h7.13 v84.0 h-7.13 Z M52.0,52.0 h30.5 v30.5 h-30.5 Z' fill='%2316334F'/></svg>">
+<link rel="preload" href="assets/fonts/Unbounded-600.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/GolosText-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="ПЛЮСМЕСТО — на главную"><svg viewBox="-2 -2 104 104" width="26" height="26" aria-hidden="true"><path d="M0,0 h84.0 v11.5 h-84.0 Z M0,72.5 h84.0 v11.5 h-84.0 Z M0,0 h11.5 v84.0 h-11.5 Z M72.5,0 h11.5 v84.0 h-11.5 Z M0,36.25 h84.0 v7.13 h-84.0 Z M38.435,0 h7.13 v84.0 h-7.13 Z M52.0,52.0 h30.5 v30.5 h-30.5 Z" fill="#16334F"/></svg><span>ПЛЮСМЕСТО</span></a>
+    <nav class="nav" aria-label="Основная навигация"><a href="catalog.html" aria-current="page">Кладовые</a><a href="how.html">Как это работает</a><a href="locations.html">Объекты</a><a href="pricing.html">Тарифы</a><a href="contacts.html">Контакты</a></nav>
+    <div class="head-cta"><a class="btn btn--sm" href="booking.html" data-cta="head"><span>Забронировать<span class="arr"></span></span></a></div>
+    <button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="drawer"><i></i></button>
+  </div>
+</header>
+<div class="drawer" id="drawer"><a href="catalog.html">Кладовые</a><a href="how.html">Как это работает</a><a href="locations.html">Объекты</a><a href="pricing.html">Тарифы</a><a href="contacts.html">Контакты</a><a href="benefits.html">Преимущества</a><a href="security.html">Безопасность</a><a href="faq.html">Вопросы</a><a href="account.html">Личный кабинет</a><a class="btn" href="booking.html"><span>Забронировать<span class="arr"></span></span></a></div>
+<main id="main">
+
+<section class="cat-head">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Главная</a><span>/</span><span>Кладовые</span></div>
+    <h1>Свободные кладовые</h1>
+    <p class="lead">Выберите формат, объект и цену. Все карточки ведут на страницу кладовой с размерами, светом и условиями.</p>
+  </div>
+</section>
+<div class="demo-banner">Демонстрационные данные: цены, номера и названия объектов — заглушки до запуска</div>
+<div class="cat-bar"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+  <span class="count" id="count">12 кладовых</span>
+  <div class="right">
+    <select class="select" id="object" aria-label="Объект">
+      <option value="all">Все объекты</option><option value="a">Объект A</option><option value="b">Объект B</option><option value="c">Объект C</option>
+    </select>
+    <select class="select" id="sort" aria-label="Сортировка">
+      <option value="area-desc">Сначала большие</option><option value="area-asc">Сначала маленькие</option>
+      <option value="price-asc">Сначала дешёвые</option><option value="price-desc">Сначала дорогие</option>
+    </select>
+  </div>
+</div></div>
+<section class="wrap">
+  <div class="cat-layout" id="catalog">
+    <aside class="filters" aria-label="Фильтры">
+      <div class="fgroup" data-filter="area">
+        <button class="fh" aria-expanded="true">Площадь <span class="plus"></span></button>
+        <div class="fgroup__body">
+          <button class="chip is-on" data-value="all" aria-pressed="true">Все</button>
+          <button class="chip" data-value="s" aria-pressed="false">S · до 3 м²</button>
+          <button class="chip" data-value="m" aria-pressed="false">M · 3–5 м²</button>
+          <button class="chip" data-value="l" aria-pressed="false">L · 5–6,5 м²</button>
+          <button class="chip" data-value="xl" aria-pressed="false">XL · от 6,5 м²</button>
+        </div>
+      </div>
+      <div class="fgroup" data-filter="format">
+        <button class="fh" aria-expanded="true">Формат <span class="plus"></span></button>
+        <div class="fgroup__body">
+          <button class="chip is-on" data-value="all" aria-pressed="true">Любой</button>
+          <button class="chip" data-value="s" aria-pressed="false">Мини</button>
+          <button class="chip" data-value="m" aria-pressed="false">Стандарт</button>
+          <button class="chip" data-value="l" aria-pressed="false">Семейная</button>
+          <button class="chip" data-value="xl" aria-pressed="false">Мастерская</button>
+        </div>
+      </div>
+      <div class="fgroup">
+        <button class="fh" aria-expanded="true">Цена, ₽ в месяц <span class="plus"></span></button>
+        <div class="fgroup__body">
+          <input type="range" id="price" min="2900" max="12000" step="100" value="12000" aria-label="Максимальная цена">
+          <div class="range-row"><span>2 900</span><span style="margin-left:auto" id="priceOut">12 000 ₽</span></div>
+        </div>
+      </div>
+      <button class="reset" id="reset">Сбросить фильтры</button>
+      <p class="mono" style="margin-top:22px;color:var(--muted);line-height:1.7">Площади и цены — демонстрационные. Реальные значения подтягиваются из системы бронирования.</p>
+    </aside>
+    <div>
+      <div class="unit-grid" id="grid">
+    <article class="ucard" data-area="3.0" data-price="2900" data-object="a"
+             data-status="available" data-format="s" data-reveal data-delay="0">
+      <div class="ucard__media">
+        <svg viewBox="0 0 800 600" role="img" aria-label="План кладовой 4,5 м²"><rect width="800" height="600" fill="#F5F2E9"/><line x1="100" y1="120" x2="100" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="196" y1="120" x2="196" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="292" y1="120" x2="292" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="388" y1="120" x2="388" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="484" y1="120" x2="484" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="580" y1="120" x2="580" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="676" y1="120" x2="676" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="120" x2="700" y2="120" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="216" x2="700" y2="216" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="312" x2="700" y2="312" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="408" x2="700" y2="408" stroke="#16334F" stroke-opacity=".08"/><rect x="100" y="120" width="600" height="360" fill="none" stroke="#16334F" stroke-width="4"/><path d="M600,480 L600,390" stroke="#F5F2E9" stroke-width="10"/><path d="M600,390 A90,90 0 0 0 690,480" fill="none" stroke="#16334F" stroke-width="2" stroke-dasharray="6 5"/><rect x="130" y="150" width="540" height="30" fill="#D8C7A8" opacity=".55"/><text x="130" y="172" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F">СТЕЛЛАЖ 4 ПОЛКИ · 120 КГ</text><text x="330" y="330" font-family="Unbounded,sans-serif" font-size="54" fill="#16334F" opacity=".9">3,0</text><text x="330" y="362" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F" opacity=".6">М²</text><line x1="100" y1="520" x2="700" y2="520" stroke="#16334F" stroke-width="1"/><text x="360" y="545" font-family="JetBrains Mono,monospace" font-size="12" fill="#16334F" opacity=".6">2 000 мм</text></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Мини</h3><div class="area">3,0 м²</div></div>
+        <div class="id">Кладовая 101 · Объект A · 1 этаж</div>
+        <div class="meta">1,5 × 2,0 м · Коробки · Сезонные вещи</div>
+        <div class="ucard__foot">
+          <div class="price">2 900 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-101.html" aria-label="Кладовая 101, 3.0 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="3.0" data-price="2900" data-object="a"
+             data-status="reserved" data-format="s" data-reveal data-delay="1">
+      <div class="ucard__media">
+        <svg viewBox="0 0 800 600" role="img" aria-label="План кладовой 4,5 м²"><rect width="800" height="600" fill="#F5F2E9"/><line x1="100" y1="120" x2="100" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="196" y1="120" x2="196" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="292" y1="120" x2="292" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="388" y1="120" x2="388" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="484" y1="120" x2="484" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="580" y1="120" x2="580" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="676" y1="120" x2="676" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="120" x2="700" y2="120" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="216" x2="700" y2="216" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="312" x2="700" y2="312" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="408" x2="700" y2="408" stroke="#16334F" stroke-opacity=".08"/><rect x="100" y="120" width="600" height="360" fill="none" stroke="#16334F" stroke-width="4"/><path d="M600,480 L600,390" stroke="#F5F2E9" stroke-width="10"/><path d="M600,390 A90,90 0 0 0 690,480" fill="none" stroke="#16334F" stroke-width="2" stroke-dasharray="6 5"/><rect x="130" y="150" width="540" height="30" fill="#D8C7A8" opacity=".55"/><text x="130" y="172" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F">СТЕЛЛАЖ 4 ПОЛКИ · 120 КГ</text><text x="330" y="330" font-family="Unbounded,sans-serif" font-size="54" fill="#16334F" opacity=".9">3,0</text><text x="330" y="362" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F" opacity=".6">М²</text><line x1="100" y1="520" x2="700" y2="520" stroke="#16334F" stroke-width="1"/><text x="360" y="545" font-family="JetBrains Mono,monospace" font-size="12" fill="#16334F" opacity=".6">2 000 мм</text></svg>
+        <div class="ucard__status is-busy"><i></i>Забронирована</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Мини</h3><div class="area">3,0 м²</div></div>
+        <div class="id">Кладовая 102 · Объект A · 1 этаж</div>
+        <div class="meta">1,5 × 2,0 м · Коробки · Лыжи</div>
+        <div class="ucard__foot">
+          <div class="price">2 900 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-102.html" aria-label="Кладовая 102, 3.0 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="4.5" data-price="3900" data-object="a"
+             data-status="available" data-format="m" data-reveal data-delay="2">
+      <div class="ucard__media">
+        <svg viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ряд дверей кладовых"><rect width="1200" height="500" fill="#F5F2E9"/><rect x="90" y="80" width="180" height="380" fill="#16334F"/><rect x="99" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="116" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="116" y="300" width="52" height="11" fill="#D8C7A8"/><text x="124" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">103</text><rect x="240" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="300" y="80" width="180" height="380" fill="#16334F"/><rect x="309" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="326" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="326" y="300" width="52" height="11" fill="#D8C7A8"/><text x="334" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">104</text><rect x="450" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="510" y="80" width="180" height="380" fill="#16334F"/><rect x="519" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="536" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="536" y="300" width="52" height="11" fill="#D8C7A8"/><text x="544" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">105</text><rect x="660" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="720" y="80" width="180" height="380" fill="#16334F"/><rect x="729" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="746" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="746" y="300" width="52" height="11" fill="#D8C7A8"/><text x="754" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">103</text><rect x="870" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="930" y="80" width="180" height="380" fill="#16334F"/><rect x="939" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="956" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="956" y="300" width="52" height="11" fill="#D8C7A8"/><text x="964" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">104</text><rect x="1080" y="330" width="7" height="70" fill="#D8C7A8"/></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Стандарт</h3><div class="area">4,5 м²</div></div>
+        <div class="id">Кладовая 103 · Объект A · 2 этаж</div>
+        <div class="meta">1,8 × 2,5 м · Чемоданы · Коляска</div>
+        <div class="ucard__foot">
+          <div class="price">3 900 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-103.html" aria-label="Кладовая 103, 4.5 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="4.8" data-price="4100" data-object="a"
+             data-status="available" data-format="m" data-reveal data-delay="0">
+      <div class="ucard__media">
+        <svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Схема коридора кладовых"><polygon points="-65.0,1257.5 865.0,1257.5 482.1,683.1 317.9,683.1" fill="#CFC9BC"/><polygon points="-65.0,-137.5 865.0,-137.5 482.1,436.9 317.9,436.9" fill="#EFEADF"/><polygon points="-65.0,-137.5 -65.0,1257.5 317.9,683.1 317.9,436.9" fill="#F5F2E9"/><polygon points="865.0,-137.5 865.0,1257.5 482.1,683.1 482.1,436.9" fill="#E7E1D4"/><polygon points="317.9,436.9 482.1,436.9 482.1,683.1 317.9,683.1" fill="#DCD5C7"/><polygon points="185.6,-127.2 221.8,-127.2 368.5,438.7 362.2,438.7" fill="#FBF1D8"/><polygon points="578.2,-127.2 614.4,-127.2 437.8,438.7 431.5,438.7" fill="#FBF1D8"/><polygon points="93.4,1025.0 195.6,870.0 195.6,387.8 93.4,301.7" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="675.9,978.5 590.3,848.6 590.3,399.7 675.9,327.5" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="154.8" y="924.0" width="10" height="10" fill="#D8C7A8"/><rect x="645.2" y="924.0" width="10" height="10" fill="#D8C7A8"/><polygon points="209.7,848.6 254.8,780.3 254.8,437.6 209.7,399.7" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="578.0,830.0 538.0,769.2 538.0,443.8 578.0,410.0" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="235.3" y="801.9" width="10" height="10" fill="#D8C7A8"/><rect x="564.7" y="801.9" width="10" height="10" fill="#D8C7A8"/><polygon points="262.1,769.2 287.4,730.8 287.4,465.1 262.1,443.8" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="531.4,759.3 508.2,724.1 508.2,468.8 531.4,449.3" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="276.0" y="740.1" width="10" height="10" fill="#D8C7A8"/><rect x="524.0" y="740.1" width="10" height="10" fill="#D8C7A8"/><polygon points="291.8,724.1 308.0,699.5 308.0,482.5 291.8,468.8" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="504.1,717.9 489.0,695.0 489.0,485.0 504.1,472.3" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="300.6" y="702.8" width="10" height="10" fill="#D8C7A8"/><rect x="499.4" y="702.8" width="10" height="10" fill="#D8C7A8"/></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Стандарт</h3><div class="area">4,8 м²</div></div>
+        <div class="id">Кладовая 104 · Объект A · 2 этаж</div>
+        <div class="meta">1,8 × 2,7 м · Спорт · Коробки</div>
+        <div class="ucard__foot">
+          <div class="price">4 100 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-104.html" aria-label="Кладовая 104, 4.8 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="4.5" data-price="3800" data-object="b"
+             data-status="available" data-format="m" data-reveal data-delay="1">
+      <div class="ucard__media">
+        <svg viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ряд дверей кладовых"><rect width="1200" height="500" fill="#F5F2E9"/><rect x="90" y="80" width="180" height="380" fill="#16334F"/><rect x="99" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="116" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="116" y="300" width="52" height="11" fill="#D8C7A8"/><text x="124" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">201</text><rect x="240" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="300" y="80" width="180" height="380" fill="#16334F"/><rect x="309" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="326" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="326" y="300" width="52" height="11" fill="#D8C7A8"/><text x="334" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">202</text><rect x="450" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="510" y="80" width="180" height="380" fill="#16334F"/><rect x="519" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="536" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="536" y="300" width="52" height="11" fill="#D8C7A8"/><text x="544" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">203</text><rect x="660" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="720" y="80" width="180" height="380" fill="#16334F"/><rect x="729" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="746" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="746" y="300" width="52" height="11" fill="#D8C7A8"/><text x="754" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">201</text><rect x="870" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="930" y="80" width="180" height="380" fill="#16334F"/><rect x="939" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="956" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="956" y="300" width="52" height="11" fill="#D8C7A8"/><text x="964" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">202</text><rect x="1080" y="330" width="7" height="70" fill="#D8C7A8"/></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Стандарт</h3><div class="area">4,5 м²</div></div>
+        <div class="id">Кладовая 201 · Объект B · 1 этаж</div>
+        <div class="meta">1,8 × 2,5 м · Чемоданы · Лыжи</div>
+        <div class="ucard__foot">
+          <div class="price">3 800 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-201.html" aria-label="Кладовая 201, 4.5 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="6.0" data-price="4800" data-object="b"
+             data-status="available" data-format="l" data-reveal data-delay="2">
+      <div class="ucard__media">
+        <svg viewBox="0 0 800 600" role="img" aria-label="План кладовой 4,5 м²"><rect width="800" height="600" fill="#F5F2E9"/><line x1="100" y1="120" x2="100" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="196" y1="120" x2="196" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="292" y1="120" x2="292" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="388" y1="120" x2="388" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="484" y1="120" x2="484" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="580" y1="120" x2="580" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="676" y1="120" x2="676" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="120" x2="700" y2="120" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="216" x2="700" y2="216" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="312" x2="700" y2="312" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="408" x2="700" y2="408" stroke="#16334F" stroke-opacity=".08"/><rect x="100" y="120" width="600" height="360" fill="none" stroke="#16334F" stroke-width="4"/><path d="M600,480 L600,390" stroke="#F5F2E9" stroke-width="10"/><path d="M600,390 A90,90 0 0 0 690,480" fill="none" stroke="#16334F" stroke-width="2" stroke-dasharray="6 5"/><rect x="130" y="150" width="540" height="30" fill="#D8C7A8" opacity=".55"/><text x="130" y="172" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F">СТЕЛЛАЖ 4 ПОЛКИ · 120 КГ</text><text x="330" y="330" font-family="Unbounded,sans-serif" font-size="54" fill="#16334F" opacity=".9">6,0</text><text x="330" y="362" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F" opacity=".6">М²</text><line x1="100" y1="520" x2="700" y2="520" stroke="#16334F" stroke-width="1"/><text x="360" y="545" font-family="JetBrains Mono,monospace" font-size="12" fill="#16334F" opacity=".6">2 000 мм</text></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Семейная</h3><div class="area">6,0 м²</div></div>
+        <div class="id">Кладовая 202 · Объект B · 1 этаж</div>
+        <div class="meta">2,0 × 3,0 м · Мебель · Техника</div>
+        <div class="ucard__foot">
+          <div class="price">4 800 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-202.html" aria-label="Кладовая 202, 6.0 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="6.5" data-price="5100" data-object="b"
+             data-status="reserved" data-format="l" data-reveal data-delay="0">
+      <div class="ucard__media">
+        <svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Схема коридора кладовых"><polygon points="-65.0,1257.5 865.0,1257.5 482.1,683.1 317.9,683.1" fill="#CFC9BC"/><polygon points="-65.0,-137.5 865.0,-137.5 482.1,436.9 317.9,436.9" fill="#EFEADF"/><polygon points="-65.0,-137.5 -65.0,1257.5 317.9,683.1 317.9,436.9" fill="#F5F2E9"/><polygon points="865.0,-137.5 865.0,1257.5 482.1,683.1 482.1,436.9" fill="#E7E1D4"/><polygon points="317.9,436.9 482.1,436.9 482.1,683.1 317.9,683.1" fill="#DCD5C7"/><polygon points="185.6,-127.2 221.8,-127.2 368.5,438.7 362.2,438.7" fill="#FBF1D8"/><polygon points="578.2,-127.2 614.4,-127.2 437.8,438.7 431.5,438.7" fill="#FBF1D8"/><polygon points="93.4,1025.0 195.6,870.0 195.6,387.8 93.4,301.7" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="675.9,978.5 590.3,848.6 590.3,399.7 675.9,327.5" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="154.8" y="924.0" width="10" height="10" fill="#D8C7A8"/><rect x="645.2" y="924.0" width="10" height="10" fill="#D8C7A8"/><polygon points="209.7,848.6 254.8,780.3 254.8,437.6 209.7,399.7" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="578.0,830.0 538.0,769.2 538.0,443.8 578.0,410.0" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="235.3" y="801.9" width="10" height="10" fill="#D8C7A8"/><rect x="564.7" y="801.9" width="10" height="10" fill="#D8C7A8"/><polygon points="262.1,769.2 287.4,730.8 287.4,465.1 262.1,443.8" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="531.4,759.3 508.2,724.1 508.2,468.8 531.4,449.3" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="276.0" y="740.1" width="10" height="10" fill="#D8C7A8"/><rect x="524.0" y="740.1" width="10" height="10" fill="#D8C7A8"/><polygon points="291.8,724.1 308.0,699.5 308.0,482.5 291.8,468.8" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="504.1,717.9 489.0,695.0 489.0,485.0 504.1,472.3" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="300.6" y="702.8" width="10" height="10" fill="#D8C7A8"/><rect x="499.4" y="702.8" width="10" height="10" fill="#D8C7A8"/></svg>
+        <div class="ucard__status is-busy"><i></i>Забронирована</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Семейная</h3><div class="area">6,5 м²</div></div>
+        <div class="id">Кладовая 203 · Объект B · 2 этаж</div>
+        <div class="meta">2,2 × 3,0 м · Мебель · Коляска</div>
+        <div class="ucard__foot">
+          <div class="price">5 100 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-203.html" aria-label="Кладовая 203, 6.5 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="6.0" data-price="4700" data-object="c"
+             data-status="available" data-format="l" data-reveal data-delay="1">
+      <div class="ucard__media">
+        <svg viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ряд дверей кладовых"><rect width="1200" height="500" fill="#F5F2E9"/><rect x="90" y="80" width="180" height="380" fill="#16334F"/><rect x="99" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="116" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="116" y="300" width="52" height="11" fill="#D8C7A8"/><text x="124" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">301</text><rect x="240" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="300" y="80" width="180" height="380" fill="#16334F"/><rect x="309" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="326" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="326" y="300" width="52" height="11" fill="#D8C7A8"/><text x="334" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">302</text><rect x="450" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="510" y="80" width="180" height="380" fill="#16334F"/><rect x="519" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="536" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="536" y="300" width="52" height="11" fill="#D8C7A8"/><text x="544" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">303</text><rect x="660" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="720" y="80" width="180" height="380" fill="#16334F"/><rect x="729" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="746" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="746" y="300" width="52" height="11" fill="#D8C7A8"/><text x="754" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">301</text><rect x="870" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="930" y="80" width="180" height="380" fill="#16334F"/><rect x="939" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="956" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="956" y="300" width="52" height="11" fill="#D8C7A8"/><text x="964" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">302</text><rect x="1080" y="330" width="7" height="70" fill="#D8C7A8"/></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Семейная</h3><div class="area">6,0 м²</div></div>
+        <div class="id">Кладовая 301 · Объект C · 1 этаж</div>
+        <div class="meta">2,0 × 3,0 м · Гардероб · Коробки</div>
+        <div class="ucard__foot">
+          <div class="price">4 700 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-301.html" aria-label="Кладовая 301, 6.0 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="9.0" data-price="6900" data-object="c"
+             data-status="available" data-format="xl" data-reveal data-delay="2">
+      <div class="ucard__media">
+        <svg viewBox="0 0 800 600" role="img" aria-label="План кладовой 4,5 м²"><rect width="800" height="600" fill="#F5F2E9"/><line x1="100" y1="120" x2="100" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="196" y1="120" x2="196" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="292" y1="120" x2="292" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="388" y1="120" x2="388" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="484" y1="120" x2="484" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="580" y1="120" x2="580" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="676" y1="120" x2="676" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="120" x2="700" y2="120" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="216" x2="700" y2="216" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="312" x2="700" y2="312" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="408" x2="700" y2="408" stroke="#16334F" stroke-opacity=".08"/><rect x="100" y="120" width="600" height="360" fill="none" stroke="#16334F" stroke-width="4"/><path d="M600,480 L600,390" stroke="#F5F2E9" stroke-width="10"/><path d="M600,390 A90,90 0 0 0 690,480" fill="none" stroke="#16334F" stroke-width="2" stroke-dasharray="6 5"/><rect x="130" y="150" width="540" height="30" fill="#D8C7A8" opacity=".55"/><text x="130" y="172" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F">СТЕЛЛАЖ 4 ПОЛКИ · 120 КГ</text><text x="330" y="330" font-family="Unbounded,sans-serif" font-size="54" fill="#16334F" opacity=".9">9,0</text><text x="330" y="362" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F" opacity=".6">М²</text><line x1="100" y1="520" x2="700" y2="520" stroke="#16334F" stroke-width="1"/><text x="360" y="545" font-family="JetBrains Mono,monospace" font-size="12" fill="#16334F" opacity=".6">2 000 мм</text></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Мастерская</h3><div class="area">9,0 м²</div></div>
+        <div class="id">Кладовая 302 · Объект C · 1 этаж</div>
+        <div class="meta">2,5 × 3,6 м · Оборудование · Паллеты</div>
+        <div class="ucard__foot">
+          <div class="price">6 900 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-302.html" aria-label="Кладовая 302, 9.0 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="9.0" data-price="6900" data-object="c"
+             data-status="available" data-format="xl" data-reveal data-delay="0">
+      <div class="ucard__media">
+        <svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Схема коридора кладовых"><polygon points="-65.0,1257.5 865.0,1257.5 482.1,683.1 317.9,683.1" fill="#CFC9BC"/><polygon points="-65.0,-137.5 865.0,-137.5 482.1,436.9 317.9,436.9" fill="#EFEADF"/><polygon points="-65.0,-137.5 -65.0,1257.5 317.9,683.1 317.9,436.9" fill="#F5F2E9"/><polygon points="865.0,-137.5 865.0,1257.5 482.1,683.1 482.1,436.9" fill="#E7E1D4"/><polygon points="317.9,436.9 482.1,436.9 482.1,683.1 317.9,683.1" fill="#DCD5C7"/><polygon points="185.6,-127.2 221.8,-127.2 368.5,438.7 362.2,438.7" fill="#FBF1D8"/><polygon points="578.2,-127.2 614.4,-127.2 437.8,438.7 431.5,438.7" fill="#FBF1D8"/><polygon points="93.4,1025.0 195.6,870.0 195.6,387.8 93.4,301.7" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="675.9,978.5 590.3,848.6 590.3,399.7 675.9,327.5" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="154.8" y="924.0" width="10" height="10" fill="#D8C7A8"/><rect x="645.2" y="924.0" width="10" height="10" fill="#D8C7A8"/><polygon points="209.7,848.6 254.8,780.3 254.8,437.6 209.7,399.7" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="578.0,830.0 538.0,769.2 538.0,443.8 578.0,410.0" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="235.3" y="801.9" width="10" height="10" fill="#D8C7A8"/><rect x="564.7" y="801.9" width="10" height="10" fill="#D8C7A8"/><polygon points="262.1,769.2 287.4,730.8 287.4,465.1 262.1,443.8" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="531.4,759.3 508.2,724.1 508.2,468.8 531.4,449.3" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="276.0" y="740.1" width="10" height="10" fill="#D8C7A8"/><rect x="524.0" y="740.1" width="10" height="10" fill="#D8C7A8"/><polygon points="291.8,724.1 308.0,699.5 308.0,482.5 291.8,468.8" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><polygon points="504.1,717.9 489.0,695.0 489.0,485.0 504.1,472.3" fill="#16334F" stroke="#0D1F30" stroke-width="0.8"/><rect x="300.6" y="702.8" width="10" height="10" fill="#D8C7A8"/><rect x="499.4" y="702.8" width="10" height="10" fill="#D8C7A8"/></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Мастерская</h3><div class="area">9,0 м²</div></div>
+        <div class="id">Кладовая 303 · Объект C · 2 этаж</div>
+        <div class="meta">2,5 × 3,6 м · Мастерская · Инструмент</div>
+        <div class="ucard__foot">
+          <div class="price">6 900 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-303.html" aria-label="Кладовая 303, 9.0 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="3.2" data-price="3000" data-object="c"
+             data-status="available" data-format="s" data-reveal data-delay="1">
+      <div class="ucard__media">
+        <svg viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ряд дверей кладовых"><rect width="1200" height="500" fill="#F5F2E9"/><rect x="90" y="80" width="180" height="380" fill="#16334F"/><rect x="99" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="116" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="116" y="300" width="52" height="11" fill="#D8C7A8"/><text x="124" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">304</text><rect x="240" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="300" y="80" width="180" height="380" fill="#16334F"/><rect x="309" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="326" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="326" y="300" width="52" height="11" fill="#D8C7A8"/><text x="334" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">305</text><rect x="450" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="510" y="80" width="180" height="380" fill="#16334F"/><rect x="519" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="536" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="536" y="300" width="52" height="11" fill="#D8C7A8"/><text x="544" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">306</text><rect x="660" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="720" y="80" width="180" height="380" fill="#16334F"/><rect x="729" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="746" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="746" y="300" width="52" height="11" fill="#D8C7A8"/><text x="754" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">304</text><rect x="870" y="330" width="7" height="70" fill="#D8C7A8"/><rect x="930" y="80" width="180" height="380" fill="#16334F"/><rect x="939" y="89" width="162" height="362" fill="none" stroke="#F5F2E9" stroke-opacity=".18"/><rect x="956" y="300" width="52" height="58" fill="#F5F2E9"/><rect x="956" y="300" width="52" height="11" fill="#D8C7A8"/><text x="964" y="340" font-family="JetBrains Mono,monospace" font-size="20" fill="#16334F">305</text><rect x="1080" y="330" width="7" height="70" fill="#D8C7A8"/></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Мини</h3><div class="area">3,2 м²</div></div>
+        <div class="id">Кладовая 304 · Объект C · 2 этаж</div>
+        <div class="meta">1,6 × 2,0 м · Коробки · Хобби</div>
+        <div class="ucard__foot">
+          <div class="price">3 000 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-304.html" aria-label="Кладовая 304, 3.2 м²"></a>
+      </div>
+    </article>
+    <article class="ucard" data-area="6.0" data-price="4900" data-object="a"
+             data-status="available" data-format="l" data-reveal data-delay="2">
+      <div class="ucard__media">
+        <svg viewBox="0 0 800 600" role="img" aria-label="План кладовой 4,5 м²"><rect width="800" height="600" fill="#F5F2E9"/><line x1="100" y1="120" x2="100" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="196" y1="120" x2="196" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="292" y1="120" x2="292" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="388" y1="120" x2="388" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="484" y1="120" x2="484" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="580" y1="120" x2="580" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="676" y1="120" x2="676" y2="480" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="120" x2="700" y2="120" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="216" x2="700" y2="216" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="312" x2="700" y2="312" stroke="#16334F" stroke-opacity=".08"/><line x1="100" y1="408" x2="700" y2="408" stroke="#16334F" stroke-opacity=".08"/><rect x="100" y="120" width="600" height="360" fill="none" stroke="#16334F" stroke-width="4"/><path d="M600,480 L600,390" stroke="#F5F2E9" stroke-width="10"/><path d="M600,390 A90,90 0 0 0 690,480" fill="none" stroke="#16334F" stroke-width="2" stroke-dasharray="6 5"/><rect x="130" y="150" width="540" height="30" fill="#D8C7A8" opacity=".55"/><text x="130" y="172" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F">СТЕЛЛАЖ 4 ПОЛКИ · 120 КГ</text><text x="330" y="330" font-family="Unbounded,sans-serif" font-size="54" fill="#16334F" opacity=".9">6,0</text><text x="330" y="362" font-family="JetBrains Mono,monospace" font-size="13" fill="#16334F" opacity=".6">М²</text><line x1="100" y1="520" x2="700" y2="520" stroke="#16334F" stroke-width="1"/><text x="360" y="545" font-family="JetBrains Mono,monospace" font-size="12" fill="#16334F" opacity=".6">2 000 мм</text></svg>
+        <div class="ucard__status"><i></i>Свободна</div>
+      </div>
+      <div class="ucard__body">
+        <div class="ucard__top"><h3>Семейная</h3><div class="area">6,0 м²</div></div>
+        <div class="id">Кладовая 305 · Объект A · 3 этаж</div>
+        <div class="meta">2,0 × 3,0 м · Мебель · Техника</div>
+        <div class="ucard__foot">
+          <div class="price">4 900 ₽<small>в месяц</small></div>
+          <span class="go"><i></i></span>
+        </div>
+        <a class="stretch" href="unit-305.html" aria-label="Кладовая 305, 6.0 м²"></a>
+      </div>
+    </article></div>
+      <div class="empty" id="empty" hidden>
+        <h3>Под эти условия ничего нет</h3>
+        <p>Попробуйте изменить площадь или цену — или оставьте заявку, и мы подберём вариант вручную.</p>
+        <div style="margin-top:18px"><a class="btn btn--ghost btn--sm" href="booking.html"><span>Оставить заявку</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="mobile-cta"><span>Кладовая от 2 900 ₽ / мес</span><a class="btn" href="catalog.html">Выбрать</a></div>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <svg viewBox="-2 -2 104 104" width="34" height="34" aria-hidden="true"><path d="M0,0 h84.0 v11.5 h-84.0 Z M0,72.5 h84.0 v11.5 h-84.0 Z M0,0 h11.5 v84.0 h-11.5 Z M72.5,0 h11.5 v84.0 h-11.5 Z M0,36.25 h84.0 v7.13 h-84.0 Z M38.435,0 h7.13 v84.0 h-7.13 Z M52.0,52.0 h30.5 v30.5 h-30.5 Z" fill="#D8C7A8"/></svg>
+        <p>Индивидуальные кладовые рядом с домом. Больше места — без переезда, ремонта и расставания с вещами.</p>
+      </div>
+      <div>
+        <h4>Кладовые</h4>
+        <a href="catalog.html">Каталог</a><a href="selection.html">Подбор формата</a><a href="locations.html">Объекты</a><a href="pricing.html">Тарифы</a>
+      </div>
+      <div>
+        <h4>Сервис</h4>
+        <a href="how.html">Как это работает</a><a href="security.html">Безопасность</a><a href="benefits.html">Преимущества</a><a href="faq.html">Вопросы и ответы</a>
+      </div>
+      <div>
+        <h4>Связь</h4>
+        <a href="contacts.html">Контакты</a><a href="booking.html">Бронирование</a><a href="account.html">Личный кабинет</a><a href="privacy.html">Политика данных</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ПЛЮСМЕСТО · демонстрационная версия сайта</span>
+      <span>Москва · телефон и адреса уточняются</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+</body></html>
