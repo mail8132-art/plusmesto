@@ -1,0 +1,14 @@
+[
+  {"id":"101","object":"a","objectName":"Объект A","format":"S","area":3.0,"dims":"1,5 × 2,0","price":2900,"status":"available","floor":1,"title":"Мини","fits":["Коробки","Сезонные вещи","Инструмент"],"art":"plan"},
+  {"id":"102","object":"a","objectName":"Объект A","format":"S","area":3.0,"dims":"1,5 × 2,0","price":2900,"status":"reserved","floor":1,"title":"Мини","fits":["Коробки","Лыжи","Детские вещи"],"art":"plan"},
+  {"id":"103","object":"a","objectName":"Объект A","format":"M","area":4.5,"dims":"1,8 × 2,5","price":3900,"status":"available","floor":2,"title":"Стандарт","fits":["Чемоданы","Коляска","Велосипед"],"art":"doors"},
+  {"id":"104","object":"a","objectName":"Объект A","format":"M","area":4.8,"dims":"1,8 × 2,7","price":4100,"status":"available","floor":2,"title":"Стандарт","fits":["Спорт","Коробки","Инструмент"],"art":"corridor"},
+  {"id":"201","object":"b","objectName":"Объект B","format":"M","area":4.5,"dims":"1,8 × 2,5","price":3800,"status":"available","floor":1,"title":"Стандарт","fits":["Чемоданы","Лыжи","Коробки"],"art":"doors"},
+  {"id":"202","object":"b","objectName":"Объект B","format":"L","area":6.0,"dims":"2,0 × 3,0","price":4800,"status":"available","floor":1,"title":"Семейная","fits":["Мебель","Техника","Гардероб"],"art":"plan"},
+  {"id":"203","object":"b","objectName":"Объект B","format":"L","area":6.5,"dims":"2,2 × 3,0","price":5100,"status":"reserved","floor":2,"title":"Семейная","fits":["Мебель","Коляска","Велосипеды"],"art":"corridor"},
+  {"id":"301","object":"c","objectName":"Объект C","format":"L","area":6.0,"dims":"2,0 × 3,0","price":4700,"status":"available","floor":1,"title":"Семейная","fits":["Гардероб","Коробки","Спорт"],"art":"doors"},
+  {"id":"302","object":"c","objectName":"Объект C","format":"XL","area":9.0,"dims":"2,5 × 3,6","price":6900,"status":"available","floor":1,"title":"Мастерская","fits":["Оборудование","Паллеты","Запас товара"],"art":"plan"},
+  {"id":"303","object":"c","objectName":"Объект C","format":"XL","area":9.0,"dims":"2,5 × 3,6","price":6900,"status":"available","floor":2,"title":"Мастерская","fits":["Мастерская","Инструмент","Стеллажи"],"art":"corridor"},
+  {"id":"304","object":"c","objectName":"Объект C","format":"S","area":3.2,"dims":"1,6 × 2,0","price":3000,"status":"available","floor":2,"title":"Мини","fits":["Коробки","Хобби","Архив"],"art":"doors"},
+  {"id":"305","object":"a","objectName":"Объект A","format":"L","area":6.0,"dims":"2,0 × 3,0","price":4900,"status":"available","floor":3,"title":"Семейная","fits":["Мебель","Техника","Детские вещи"],"art":"plan"}
+]
